@@ -3,7 +3,8 @@ Use commands already installed by default on most of linux and mac systems.
 
 # the code, style, ideas, ... are a big piece of ...
 on the first it was a small proof of concept, and code was growing<br>
-A lot of things can be put into loops, clauses etc. If you know how to do this and want to change it - please do it. As for now it works and new ideas are evaluated. 
+A lot of things can be put into loops, clauses etc. If you know how to do this and want to change it - please do it. <br>
+As for now it works and new ideas are evaluated. It's a quickfix here and a workaround there. The more files and languages are handled the funnier it gets :)
 
 # why not on this xyz system ...
 because it should be as portable as possible.
