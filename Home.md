@@ -2,6 +2,7 @@ Welcome to the backendscripts wiki!
 
 # further information on bash-scripts-for-pdf-gerneration
 
+[Download a snapshot as ZIP-file](https://github.com/refugee-phrasebook/backendscripts/archive/master.zip)<br>
 [How to run it](https://github.com/refugee-phrasebook/backendscripts/wiki/running-bash-scripts-for-pdf-generation) <br>
 [Hints for developers](https://github.com/refugee-phrasebook/backendscripts/wiki/Hints-for-developers)<br>
 [How it works](https://github.com/refugee-phrasebook/backendscripts/wiki/How-it-works)<br>
