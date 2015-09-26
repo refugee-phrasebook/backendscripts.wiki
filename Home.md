@@ -1,6 +1,9 @@
 Welcome to the backendscripts wiki!
 
-# further information on bash-scripts-for-pdf-gerneration
+# bash-scripts-for-pdf-gerneration
+
+these scripts are at an alpha state - proof of concept - partially already working. Please read the current [issues](https://github.com/refugee-phrasebook/backendscripts/issues)
+
 
 [Download a snapshot as ZIP-file](https://github.com/refugee-phrasebook/backendscripts/archive/master.zip)<br>
 [How to run it](https://github.com/refugee-phrasebook/backendscripts/wiki/running-bash-scripts-for-pdf-generation) <br>
