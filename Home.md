@@ -7,3 +7,4 @@ Welcome to the backendscripts wiki!
 [Hints for developers](https://github.com/refugee-phrasebook/backendscripts/wiki/Hints-for-developers)<br>
 [How it works](https://github.com/refugee-phrasebook/backendscripts/wiki/How-it-works)<br>
 [How to run offline](https://github.com/refugee-phrasebook/backendscripts/wiki/Run-offline)<br>
+[How to help, how to give feedback](https://github.com/refugee-phrasebook/backendscripts/wiki/give-feedback)<br>
