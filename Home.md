@@ -4,6 +4,9 @@ Welcome to the backendscripts wiki!
 
 these scripts are at an alpha state - proof of concept - partially already working. Please read the current [issues](https://github.com/refugee-phrasebook/backendscripts/issues)
 
+Like Pandoc - a universal document converter, this is somehow a conversion toolset.
+This one aims to take the raw datasets and create the needed output. Maybe some PDF. Maybe we can convert to something else you need.
+
 
 [Download a snapshot as ZIP-file](https://github.com/refugee-phrasebook/backendscripts/archive/master.zip)<br>
 [How to run it](https://github.com/refugee-phrasebook/backendscripts/wiki/running-bash-scripts-for-pdf-generation) <br>
